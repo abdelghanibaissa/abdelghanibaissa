@@ -1,7 +1,7 @@
 # Abdelghani BAISSA
 
 **Data Scientist · AI / Machine Learning Engineer · Data & BI Engineer**  
-Safi, Morocco (Open to Casablanca / Rabat · Remote · Immediate availability)
+Safi, Morocco (Open to relocate anywhere in Morocco · Remote · Immediate availability)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdelghani%20BAISSA-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/abdelghani-baissa-77570b254)
 [![Email](https://img.shields.io/badge/Email-baissaabdelghani%40gmail.com-EA4335?style=flat&logo=gmail)](mailto:baissaabdelghani@gmail.com)
